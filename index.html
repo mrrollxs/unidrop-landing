@@ -1,115 +1,162 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UniDrop — Easily share files and clipboard between any device</title>
-<meta name="description" content="UniDrop unifica file, link e clipboard sharing in un'unica app semplice e veloce, per tutti i tuoi dispositivi.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniDrop: share files and clipboard between any device</title>
+<meta name="claude:search" content="Landing page for UniDrop, a file sharing app: send a link anyone can open, share directly with nearby devices, and sync the clipboard. All-black, monochrome page that opens on a moving landscape of fine particles where a drop of light falls and ripples out, with a large monospace slogan, then real screenshots of the app. Clean, professional style similar to a premium tech product site.">
+<meta name="description" content="Send files with a link anyone can open, share directly with devices nearby, and move copied text between screens. Free on Android, iPhone, Mac and Windows.">
 <link rel="icon" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ============ HERO ============ -->
-<section class="section hero">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <p class="eyebrow">UNIDROP</p>
-      <h1>Easily share files and clipboard between any device.</h1>
-      <p class="lead">Forget emails, cables, and complicated services. UniDrop unifies file, link, and clipboard sharing into one simple, fast app. For all your devices.</p>
+<header class="nav">
+  <div class="wrap navrow">
+    <a href="#intro" class="brand"><img src="images/favicon.png" alt="">UniDrop</a>
+    <nav>
+      <a href="#link">Link</a>
+      <a href="#nearby">Nearby</a>
+      <a href="#clipboard">Clipboard</a>
+      <a href="download/index.html" class="btn small">Download</a>
+    </nav>
+  </div>
+</header>
+
+<section class="intro" id="intro" aria-label="UniDrop">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="wrap introtext">
+    <div>
+      <h1 class="slogan">Drop it here.<br>Pick it up <em>anywhere</em>.</h1>
+      <p class="sub">Files, links and clipboard between your phone and your computer. No cables, no accounts.</p>
     </div>
-    <div class="hero-media">
-      <div class="hero-card">
-        <img src="images/hero-icon.png" alt="Icona di condivisione file UniDrop" class="hero-icon">
-      </div>
+    <div class="introside">
+      <a href="download/index.html" class="btn">Download for free</a>
+      <span class="mono dim">Android · iPhone · Mac · Windows</span>
     </div>
   </div>
 </section>
 
-<!-- ============ FEATURES ============ -->
-<section class="section features">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow">UNIDROP</p>
-      <h2>One App, Three Ways to Share</h2>
-      <p class="lead">UniDrop integrates three powerful tools into a single, clean, and functional interface.</p>
-    </div>
+<main>
 
-    <div class="feature-grid">
-      <div class="feature-card feature-card--bordered">
-        <div class="feature-icon">
-          <img src="images/icon-link.png" alt="Icona link">
-        </div>
-        <h3>Share Anywhere, with a Link.</h3>
-        <p>Send files to any device, anywhere in the world, with a simple web link valid for 24 hours. Lost the link? No problem. You'll find all your generated links from the last 24 hours in your history.</p>
-      </div>
-
-      <div class="feature-card feature-card--filled">
-        <div class="feature-icon">
-          <img src="images/icon-nearby.png" alt="Icona condivisione nelle vicinanze">
-        </div>
-        <h3>Effortless Nearby Sharing.</h3>
-        <p>Send a photo, video, or document to any nearby device in a flash. Forget operating system and network barriers and share with ultimate simplicity.</p>
-      </div>
-
-      <div class="feature-card feature-card--bordered">
-        <div class="feature-icon">
-          <img src="images/icon-clipboard.png" alt="Icona clipboard">
-        </div>
-        <h3>Your Clipboard, On Command.</h3>
-        <p>Pair your devices and use the quick sync button to send copied text from one screen to another. Simple and fast.</p>
-      </div>
+<section class="product">
+  <div class="wrap">
+    <figure class="stage">
+      <img class="pad" src="images/app/ipad_act.webp" alt="UniDrop on iPad: activity">
+      <img class="win" src="images/app/win_web.webp" alt="UniDrop on Windows: a link ready with its QR code">
+      <img class="phone" src="images/app/phone_web_ready.webp" alt="UniDrop on iPhone: link ready">
+      <figcaption class="mono dim">iPad · Windows · iPhone. Same app, same features.</figcaption>
+    </figure>
+    <div class="facts">
+      <div><b>300 MB</b><span>per link, up to 20 files</span></div>
+      <div><b>24 h</b><span>then the link expires by itself</span></div>
+      <div><b>Any browser</b><span>the other person installs nothing</span></div>
+      <div><b>4 platforms</b><span>one app on all of them</span></div>
     </div>
   </div>
 </section>
 
-<!-- ============ DOWNLOAD ============ -->
-<section class="section download">
-  <div class="container section-head">
-    <p class="eyebrow">UNIDROP</p>
-    <h2>Available Everywhere You Work.</h2>
-
-    <div class="platform-row">
-      <span class="icon-circle">
-        <img src="images/icon-apple.svg" alt="Disponibile su Apple">
-      </span>
-      <span class="icon-circle">
-        <img src="images/icon-android.svg" alt="Disponibile su Android" class="icon-android">
-      </span>
-      <span class="icon-circle">
-        <img src="images/icon-windows.png" alt="Disponibile su Windows">
-      </span>
+<section class="feat" id="link">
+  <div class="wrap featgrid">
+    <div class="copy">
+      <p class="mono dim">Link</p>
+      <h2>A link <em>anyone</em> can open.</h2>
+      <p>Pick files or drag a whole folder in. UniDrop uploads them and gives you a link and a QR code. The other person opens it in any browser, no app needed.</p>
+      <ul class="list">
+        <li>Live progress with speed and time left</li>
+        <li>Folders are zipped for you</li>
+        <li>Your recent links stay a tap away</li>
+      </ul>
     </div>
-
-    <!-- link alla pagina di download (stesso sito, cartella /download) -->
-    <a href="download/" class="download-btn">
-      <span>Download</span>
-      <img src="images/icon-download.svg" alt="">
-    </a>
+    <figure class="duo">
+      <img class="win" src="images/app/mac_web.webp" alt="UniDrop on Mac: link ready with QR code">
+      <img class="phone" src="images/app/phone_web_up.webp" alt="Upload in progress on a phone">
+      <figcaption class="mono dim">Mac · Android</figcaption>
+    </figure>
   </div>
 </section>
 
-<!-- ============ FOOTER ============ -->
-<footer class="section footer">
-  <div class="container footer-top">
-    <a href="mailto:unidrop.app@gmail.com" class="footer-contact">
-      <span class="footer-title">Contact us!</span>
-      <span class="icon-circle" aria-hidden="true">
-        <img src="images/icon-mail.svg" alt="">
-      </span>
-    </a>
+<section class="feat" id="nearby">
+  <div class="wrap featgrid rev">
+    <div class="copy">
+      <p class="mono dim">Nearby</p>
+      <h2>Straight to the device <em>next to you</em>.</h2>
+      <p>On the same Wi-Fi your devices simply show up. Tap one and send. On different networks, connect with a short code or a QR and it works anyway.</p>
+      <ul class="list">
+        <li>Phone to PC, Mac to Android, any mix</li>
+        <li>Save your devices and reconnect in one tap</li>
+        <li>Large files at full network speed</li>
+      </ul>
+    </div>
+    <figure class="duo">
+      <img class="win" src="images/app/mac_near.webp" alt="Nearby devices on Mac, light theme">
+      <img class="phone" src="images/app/phone_near_xfer.webp" alt="A phone sending files to a PC">
+      <figcaption class="mono dim">Mac · iPhone · Windows PC</figcaption>
+    </figure>
   </div>
+</section>
 
-  <div class="container footer-bottom">
-    <p>© <span id="year"></span> getunidrop.app | <a href="https://htmlpreview.github.io/?https://gist.githubusercontent.com/mrrollxs/1e729630d2fc4e39996c9472dfe00812/raw/f1b31f10afc0c591bf0d191203cd925da1d35d8b/privacy-policy.html">Privacy Policy</a> | <a href="https://htmlpreview.github.io/?https://gist.githubusercontent.com/mrrollxs/3b09e021489aa4708fdbfb7f42820439/raw/f1c7b82ce6d5c4605d9c54c8f6bb31232483409f/terms-and-conditions.html">Terms &amp; Conditions</a></p>
+<section class="feat" id="clipboard">
+  <div class="wrap featgrid">
+    <div class="copy">
+      <p class="mono dim">Clipboard</p>
+      <h2>Copy here, paste <em>there</em>.</h2>
+      <p>Pair your phone with your computer once. Send what you copied with one button and it lands ready to paste. On Windows it can even send what you copy automatically.</p>
+      <ul class="list">
+        <li>Text arrives already copied</li>
+        <li>Everything you received, in one list</li>
+        <li>Pair with a QR, unpair any time</li>
+      </ul>
+    </div>
+    <figure class="duo">
+      <img class="win" src="images/app/win_clip.webp" alt="Clipboard sync on Windows">
+      <img class="phone" src="images/app/phone_clip.webp" alt="Clipboard on a phone">
+      <figcaption class="mono dim">Windows · Android</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="new">
+  <div class="wrap">
+    <h2>New in this version.</h2>
+    <div class="cols">
+      <article><p class="mono dim">Design</p><h3>A whole new look</h3><p>Cleaner screens, light and dark themes, progress you can actually read.</p></article>
+      <article><p class="mono dim">Windows</p><h3>Drag and drop</h3><p>Drop files or folders onto the window to share them. Folders are compressed for you.</p></article>
+      <article><p class="mono dim">Nearby</p><h3>Connect with a code</h3><p>Not on the same Wi-Fi? A short code or QR links two devices anywhere.</p></article>
+      <article><p class="mono dim">Activity</p><h3>One timeline</h3><p>Every link, file and clip in one place, grouped by day, with previews.</p></article>
+    </div>
+    <div class="pair">
+      <img class="phone" src="images/app/phone_code.webp" alt="Receive files with a code">
+      <img class="phone up" src="images/app/phone_act.webp" alt="Activity timeline">
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap endrow">
+    <h2 class="slogan small">Send your first file<br>in <em>under a minute</em>.</h2>
+    <a href="download/index.html" class="btn">Download UniDrop</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="cols">
+      <div><p class="mono dim">Product</p><a href="#link">Link sharing</a><a href="#nearby">Nearby sharing</a><a href="#clipboard">Clipboard sync</a></div>
+      <div><p class="mono dim">Download</p><a href="download/index.html">Android</a><a href="download/index.html">iPhone and Mac</a><a href="download/index.html">Windows</a></div>
+      <div><p class="mono dim">Legal</p><a href="https://htmlpreview.github.io/?https://gist.githubusercontent.com/mrrollxs/1e729630d2fc4e39996c9472dfe00812/raw/f1b31f10afc0c591bf0d191203cd925da1d35d8b/privacy-policy.html">Privacy Policy</a><a href="https://htmlpreview.github.io/?https://gist.githubusercontent.com/mrrollxs/3b09e021489aa4708fdbfb7f42820439/raw/f1c7b82ce6d5c4605d9c54c8f6bb31232483409f/terms-and-conditions.html">Terms &amp; Conditions</a></div>
+      <div><p class="mono dim">Contact</p><a href="mailto:unidrop.app@gmail.com">unidrop.app@gmail.com</a></div>
+    </div>
+    <p class="mono dim copy">© <span id="year">2026</span> UniDrop · getunidrop.app</p>
   </div>
 </footer>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+<script src="intro.js"></script>
+<script>{document.getElementById('year').textContent=new Date().getFullYear();}</script>
 </body>
 </html>

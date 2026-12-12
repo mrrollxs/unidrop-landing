@@ -1,182 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UniDrop - Download</title> 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="https://getunidrop.app/assets/images/favicon-32x32.png">
-
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background: linear-gradient(135deg, #0a0f1e 0%, #1a1f2e 100%);
-            color: #E2E8F0;
-            padding: 40px 20px;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            text-align: center;
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            background: linear-gradient(135deg, #00F2EA 0%, #00BFA5 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .subtitle {
-            text-align: center;
-            font-size: 1.2rem;
-            color: #a0aec0;
-            margin-bottom: 3rem;
-        }
-
-        .download-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
-            margin-bottom: 3rem;
-        }
-
-        .download-card {
-            background: rgba(45, 55, 72, 0.3);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 16px;
-            padding: 32px 24px;
-            text-align: center;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .download-card:hover {
-            transform: translateY(-8px);
-            border-color: #00F2EA;
-            box-shadow: 0 10px 30px rgba(0, 242, 234, 0.1);
-        }
-
-        .platform-icon {
-            font-size: 2.5rem;
-            margin-bottom: 16px;
-        }
-
-        .platform-name {
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #fff;
-        }
-
-        .platform-desc {
-            font-size: 0.9rem;
-            color: #a0aec0;
-            margin-bottom: 24px;
-            min-height: 40px;
-            flex-grow: 1;
-        }
-
-        .download-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 12px 24px;
-            border-radius: 8px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            width: 100%;
-            margin-bottom: 8px;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, #00F2EA 0%, #00BFA5 100%);
-            color: #000;
-        }
-
-        .btn-primary:hover {
-            transform: scale(1.05);
-            box-shadow: 0 4px 20px rgba(0, 242, 234, 0.3);
-        }
-
-        .download-info {
-            font-size: 0.8rem;
-            color: #718096;
-            margin-top: 8px;
-        }
-        
-        footer {
-            text-align: center;
-            margin-top: 4rem;
-            color: #718096;
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 768px) {
-            h1 { font-size: 2.5rem; }
-            .download-grid { grid-template-columns: 1fr; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download UniDrop</title>
+<meta name="claude:search" content="Download page for UniDrop, a file sharing app: one card per platform (Windows, Android, iPhone and iPad, Mac) with a link to its store, and three steps to get started. All-black, monochrome page with a band of moving particles at the top and monospace titles. Similar to a premium app download page.">
+<meta name="description" content="Get UniDrop for Windows, Android, iPhone, iPad and Mac.">
+<link rel="icon" href="../images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
 </head>
-<body>
-    <div class="container">
-        <h1>Download UniDrop</h1>
-        <p class="subtitle">Universal file sharing for all your devices.</p>
+<body id="top">
 
-        <div class="download-grid">
-            
-            <!-- iOS & iPadOS -->
-            <div class="download-card">
-                <div class="platform-icon">📱</div>
-                <h3 class="platform-name">iPhone & iPad</h3>
-                <p class="platform-desc">For devices running iOS 14.0 or newer. Available on the App Store.</p>
-                <a href="https://apps.apple.com/us/app/unidrop-file-sharing/id6753228246" target="_blank" class="download-btn btn-primary">Download on the App Store</a>
-                <p class="download-info">Version 1.0</p>
-            </div>
-            
-            <!-- macOS -->
-            <div class="download-card">
-                <div class="platform-icon">💻</div>
-                <h3 class="platform-name">macOS</h3>
-                <p class="platform-desc">For Macs with Intel or Apple Silicon chips running macOS 11.0 or newer.</p>
-                <a href="https://apps.apple.com/us/app/unidrop-file-sharing/id6753228246" target="_blank" class="download-btn btn-primary">Download on the Mac App Store</a>
-                <p class="download-info">Version 1.0</p>
-            </div>
-            
-            <!-- WINDOWS -->
-            <div class="download-card">
-                <div class="platform-icon">🪟</div>
-                <h3 class="platform-name">Windows</h3>
-                <p class="platform-desc">For Windows 10 & 11, available directly from the Microsoft Store.</p>
-                <a href="https://apps.microsoft.com/detail/9P55D07BFDGP" class="download-btn btn-primary">Get it from Microsoft</a>
-                <p class="download-info">Version 1.0</p>
-            </div>
+<header class="nav">
+  <div class="wrap navrow">
+    <a href="../index.html" class="brand"><img src="../images/favicon.png" alt="">UniDrop</a>
+    <nav>
+      <a href="../index.html#link">Link</a>
+      <a href="../index.html#nearby">Nearby</a>
+      <a href="../index.html#clipboard">Clipboard</a>
+      <a href="../index.html" class="btn small">Home</a>
+    </nav>
+  </div>
+</header>
 
-            <!-- ANDROID -->
-            <div class="download-card">
-                <div class="platform-icon">🤖</div>
-                <h3 class="platform-name">Android</h3>
-                <p class="platform-desc">For Android devices running version 5.0 or newer. Available on Google Play.</p>
-                <a href="https://play.google.com/store/apps/details?id=com.getunidrop.app" target="_blank" class="download-btn btn-primary">Get it on Google Play</a>
-                <p class="download-info">Version 1.0</p>
-            </div>
-
-        </div>
-        
-        <footer>
-            <p>&copy; 2025 getunidrop.app</p>
-        </footer>
-
+<section class="intro short" aria-label="Download">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="wrap introtext">
+    <div>
+      <h1 class="slogan">Get UniDrop<br>on <em>every device</em>.</h1>
+      <p class="sub">Free. Install it on two devices and send your first file in under a minute.</p>
     </div>
+  </div>
+</section>
+
+<main>
+<section class="dl">
+  <div class="wrap">
+    <p class="mono dim" id="hint">Choose your device.</p>
+    <div class="cards">
+      <article class="card" data-os="windows">
+        <p class="mono dim">Windows 10 and 11</p>
+        <h3>Windows</h3>
+        <p>From the Microsoft Store, with automatic updates.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9P55D07BFDGP">Get it from Microsoft</a>
+      </article>
+      <article class="card" data-os="android">
+        <p class="mono dim">Android 5.0 or later</p>
+        <h3>Android</h3>
+        <p>From Google Play.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.getunidrop.app">Get it on Google Play</a>
+      </article>
+      <article class="card" data-os="ios">
+        <p class="mono dim">iOS and iPadOS 14 or later</p>
+        <h3>iPhone and iPad</h3>
+        <p>From the App Store.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/unidrop-file-sharing/id6753228246">Download on the App Store</a>
+      </article>
+      <article class="card" data-os="mac">
+        <p class="mono dim">macOS 11 or later · Intel and Apple silicon</p>
+        <h3>Mac</h3>
+        <p>From the Mac App Store.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/unidrop-file-sharing/id6753228246">Download on the Mac App Store</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="wrap featgrid">
+    <div class="copy">
+      <p class="mono dim">Getting started</p>
+      <h2>Three steps, <em>one minute</em>.</h2>
+    </div>
+    <ol class="list nums">
+      <li><b>Install UniDrop on two devices.</b> Any mix: phone, tablet, Mac or PC.</li>
+      <li><b>Pick how to send.</b> A link for anyone, Nearby for the device next to you, or Clipboard for text.</li>
+      <li><b>Done.</b> No account and no sign-up. Files arrive where you need them.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><p class="mono dim">Product</p><a href="../index.html#link">Link sharing</a><a href="../index.html#nearby">Nearby sharing</a><a href="../index.html#clipboard">Clipboard sync</a></div>
+      <div><p class="mono dim">Download</p><a href="#top">Android</a><a href="#top">iPhone and Mac</a><a href="#top">Windows</a></div>
+      <div><p class="mono dim">Legal</p><a href="https://htmlpreview.github.io/?https://gist.githubusercontent.com/mrrollxs/1e729630d2fc4e39996c9472dfe00812/raw/f1b31f10afc0c591bf0d191203cd925da1d35d8b/privacy-policy.html">Privacy Policy</a><a href="https://htmlpreview.github.io/?https://gist.githubusercontent.com/mrrollxs/3b09e021489aa4708fdbfb7f42820439/raw/f1c7b82ce6d5c4605d9c54c8f6bb31232483409f/terms-and-conditions.html">Terms &amp; Conditions</a></div>
+      <div><p class="mono dim">Contact</p><a href="../index.html#contact">Write to us</a></div>
+    </div>
+    <p class="mono dim copy">© <span id="year">2026</span> UniDrop · getunidrop.app</p>
+  </div>
+</footer>
+
+<script src="../intro.js"></script>
+<script>{
+document.getElementById('year').textContent=new Date().getFullYear();
+// put the visitor's own platform first and mark it
+const ua=navigator.userAgent,touch=navigator.maxTouchPoints>1;
+const os=/Android/i.test(ua)?'android':/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&touch)?'ios':/Macintosh/.test(ua)?'mac':/Windows/.test(ua)?'windows':'';
+const names={android:'Android',ios:'iPhone and iPad',mac:'Mac',windows:'Windows'};
+const card=os&&document.querySelector(`.card[data-os="${os}"]`);
+if(card){card.classList.add('mine');card.parentNode.prepend(card);document.getElementById('hint').textContent=`Looks like you're on ${names[os]}.`}
+}</script>
 </body>
 </html>
