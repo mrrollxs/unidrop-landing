@@ -49,15 +49,14 @@ a:focus-visible{outline:1px solid #fff;outline-offset:4px}
 .stage .win{width:74%;margin-left:auto;margin-right:6%;position:relative;z-index:1}
 .stage .pad{position:absolute;left:0;bottom:4%;width:40%;z-index:2}
 .stage .phone{position:absolute;right:0;bottom:0;width:19%;z-index:3}
-figcaption{margin-top:18px;text-align:center}
-.stage figcaption{position:absolute;left:0;right:0;bottom:-34px}
+.cap{margin:28px 0 0;text-align:center}
 .win{display:block;border-radius:10px;border:1px solid #2a2b2e;box-shadow:0 50px 100px -40px #000,0 0 0 1px #0008}
 .pad{border-radius:22px;border:9px solid #161617;box-shadow:0 0 0 1px #333,0 40px 80px -30px #000}
 .phone{border-radius:34px;border:5px solid #1b1b1c;box-shadow:0 0 0 1px #333,0 40px 70px -24px #000;background:#000}
 .duo{position:relative;margin:0;padding-bottom:8%}
 .duo .win{width:88%}
 .duo .phone{position:absolute;right:0;bottom:0;width:27%}
-.duo figcaption{position:absolute;left:0;bottom:-30px;margin:0;text-align:left}
+.copy+div .cap,.featgrid .cap{text-align:left}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line);padding-top:28px}
 .facts b{display:block;font:400 clamp(22px,2.4vw,32px)/1.2 "Geist Mono",monospace;letter-spacing:-.05em;color:#fff}
 .facts span{color:var(--grey);font-size:14px}
@@ -93,7 +92,7 @@ figcaption{margin-top:18px;text-align:center}
 }
 @media(max-width:520px){.phone{border-width:3px;border-radius:20px}.pad{border-width:5px;border-radius:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(max-width:700px){.stage{padding-bottom:16%}.stage figcaption{bottom:-8px}}
+@media(max-width:700px){.stage{padding-bottom:12%}}
 
 /* download page */
 .intro.short{min-height:min(60svh,560px)}
